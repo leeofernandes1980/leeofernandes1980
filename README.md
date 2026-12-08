@@ -17,10 +17,10 @@ estatística resolve um problema real do dia a dia.
 
 ## Tecnologias
 
-**Dados:** Python · pandas · SQL · estatística aplicada
-**Web e mobile:** TypeScript · React · Next.js · React Native/Expo · Tailwind CSS
-**Bancos e backend:** Supabase/PostgreSQL · SQLite · DuckDB
-**Qualidade e segurança:** Vitest/Jest · GitHub Actions · gitleaks · LGPD
+- **Dados:** Python · pandas · SQL · estatística aplicada
+- **Web e mobile:** TypeScript · React · Next.js · React Native/Expo · Tailwind CSS
+- **Bancos e backend:** Supabase/PostgreSQL · SQLite · DuckDB
+- **Qualidade e segurança:** Vitest/Jest · GitHub Actions · gitleaks · LGPD
 
 ## Como trabalho
 
